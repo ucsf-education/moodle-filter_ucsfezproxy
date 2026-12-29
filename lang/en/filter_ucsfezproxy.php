@@ -21,6 +21,7 @@
  * @copyright  The Regents of the University of California
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
+
 $string['filtername'] = 'UCSF EZPRoxy URL Prefixer';
 $string['prefixurl'] = 'EZProxy Prefix URL';
 $string['prefixurl_help'] = 'The EZProxy URL used to prefix URLs in the filtered text contents.';

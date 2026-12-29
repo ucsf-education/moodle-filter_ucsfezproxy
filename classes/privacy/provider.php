@@ -21,9 +21,11 @@
  * @copyright  The Regents of the University of California
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
+
 namespace filter_ucsfezproxy\privacy;
 
 use core_privacy\local\metadata\null_provider;
+
 /**
  * Privacy Subsystem for filter_ucsfezproxy implementing null_provider.
  *
